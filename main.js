@@ -19,7 +19,7 @@ const PRODUTOS = [
     linha: "comp",
     preco: "4290",
     desc: "Tela Full HD, teclado com numérico reduzido e bateria para o dia todo.",
-    img: "produto0.png",
+    img: "Mídia/ImagemProduto/produto0.png",
   },
   {
     nome: "Desktop Office, i5, 8 GB, SSD 256 GB",
@@ -27,7 +27,7 @@ const PRODUTOS = [
     linha: "comp",
     preco: "2890",
     desc: "Torre compacta para caixa e atendimento, com Windows 11 Pro.",
-    img: "produto1.png",
+    img: "Mídia/ImagemProduto/produto1.png",
   },
   {
     nome: "Mini PC Compacto, Ryzen 5, 16 GB",
@@ -35,7 +35,7 @@ const PRODUTOS = [
     linha: "comp",
     preco: "2390",
     desc: "Cabe atrás do monitor e gasta pouca energia. Ideal para recepção.",
-    img: "produto2.png",
+    img: "Mídia/ImagemProduto/produto2.png",
   },
   {
     nome: 'Monitor 24" Full HD IPS',
@@ -43,7 +43,7 @@ const PRODUTOS = [
     linha: "comp",
     preco: "849",
     desc: "Ângulo de visão aberto, entradas HDMI e DisplayPort, base ajustável.",
-    img: "produto3.png",
+    img: "Mídia/ImagemProduto/produto3.png",
   },
   {
     nome: "Switch gerenciável Gigabit, 24 portas",
@@ -51,7 +51,7 @@ const PRODUTOS = [
     linha: "rede",
     preco: "1690",
     desc: "VLANs, controle de banda e portas sobrando para a empresa crescer.",
-    img: "produto4.png",
+    img: "Mídia/ImagemProduto/produto4.png",
   },
   {
     nome: "Access Point Wi-Fi 6 de teto",
@@ -59,7 +59,7 @@ const PRODUTOS = [
     linha: "rede",
     preco: "780",
     desc: "Rede separada para visitantes e alimentação pelo cabo de rede (PoE).",
-    img: "produto5.png",
+    img: "Mídia/ImagemProduto/produto5.png",
   },
   {
     nome: "Roteador dual WAN com VLAN",
@@ -67,7 +67,7 @@ const PRODUTOS = [
     linha: "rede",
     preco: "620",
     desc: "Dois links de internet com troca automática se um cair.",
-    img: "produto6.png",
+    img: "Mídia/ImagemProduto/produto6.png",
   },
   {
     nome: "Cabo CAT6, caixa com 305 m",
@@ -75,7 +75,7 @@ const PRODUTOS = [
     linha: "rede",
     preco: "690",
     desc: "Par trançado para pontos de rede Gigabit, com capa antichama.",
-    img: "produto7.png",
+    img: "Mídia/ImagemProduto/produto7.png",
   },
   {
     nome: "NAS de 2 baias",
@@ -83,7 +83,7 @@ const PRODUTOS = [
     linha: "prot",
     preco: "2190",
     desc: "Compartilha arquivos e faz backup automático. Discos vendidos à parte.",
-    img: "produto8.png",
+    img: "Mídia/ImagemProduto/produto8.png",
   },
   {
     nome: "Nobreak senoidal 1500 VA",
@@ -91,7 +91,7 @@ const PRODUTOS = [
     linha: "prot",
     preco: "2450",
     desc: "Energia limpa para servidor e switch, com proteção contra queima.",
-    img: "produto9.png",
+    img: "Mídia/ImagemProduto/produto9.png",
   },
   {
     nome: "SSD NVMe 1 TB",
@@ -99,7 +99,7 @@ const PRODUTOS = [
     linha: "prot",
     preco: "520",
     desc: "Troca o disco antigo e deixa o computador bem mais rápido.",
-    img: "produto10.png",
+    img: "Mídia/ImagemProduto/produto10.png",
   },
   {
     nome: "HD externo 2 TB, USB 3.0",
@@ -107,7 +107,7 @@ const PRODUTOS = [
     linha: "prot",
     preco: "489",
     desc: "Segunda mídia local para a cópia de segurança diária.",
-    img: "produto11.png",
+    img: "Mídia/ImagemProduto/produto11.png",
   },
   /* 13º Produto Extra — Ficha da Equipe (Seção 4) */
   {
@@ -116,7 +116,7 @@ const PRODUTOS = [
     linha: "rede",
     preco: "1890",
     desc: "Proteção de borda, VPN segura para filiais e bloqueio de ameaças em tempo real.",
-    img: "produto12.png",
+    img: "Mídia/ImagemProduto/produto12.png",
   },
 ];
 
@@ -163,25 +163,11 @@ function formatarMoeda(valor) {
   return formatadorBRL.format(numero);
 }
 
-<<<<<<< HEAD
 function obterAbaInicial() {
   try {
     const salva = sessionStorage.getItem(CHAVE_ABA_STORAGE);
     if (salva && ABAS_VALIDAS.includes(salva)) {
       return salva;
-=======
-function function obterAbaInicial() {
-  try {
-    const salva = sessionStorage.getItem(CHAVE_ABA_STORAGE);
-    if (salva && ABAS_VALIDAS.includes(salva)) {
-      return salva;
-    }
-  } catch (_) {
-    // Ignora caso sessionStorage esteja indisponível
-  }
-  return "empresa";
-}
->>>>>>> d816490 (Atualiza arquivos e organiza mídia do projeto)
     }
   } catch (_) {
     // Ignora caso sessionStorage esteja indisponível

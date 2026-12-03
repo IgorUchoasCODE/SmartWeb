@@ -4,10 +4,15 @@ Projeto web desenvolvido em HTML, CSS e JavaScript.
 
 ## Como executar
 
-Abra o arquivo `index.html` em um navegador.
+Abra `index.html` em um navegador ou use o Live Server do VS Code.
 
 ## Estrutura
 
-- `index.html` — contém a estrutura HTML, os estilos CSS e as funcionalidades JavaScript do projeto.
+- `index.html` — estrutura semântica da página.
+- `css/estilos.css` — estilos responsivos e componentes visuais.
+- `js/app.js` — catálogo, filtros, carrinho, formulário e FAQ.
+- `Mídia/` — imagens da loja.
+- `Mídia/ImagemProduto/` — imagens dos produtos e painel do switch.
+- `Mídia/logo.png` — logotipo da SmartWeb.
 
-Não é necessário instalar dependências para executar a versão atual.
+Não é necessário instalar dependências.
