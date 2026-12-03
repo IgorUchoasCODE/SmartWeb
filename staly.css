@@ -1040,3 +1040,262 @@ width: 100%;
 .acoes-pedido .botao {
 width: 100%;
 }
+
+/*
+BLOCO: Seção 3 - Contato e Formulário
+PARA QUE SERVE: Estruturar os campos de contato e os canais telefônicos/e-mail da loja.
+O QUE FAZ: Formulário com validação inline acessível e botões de cópia direta para a área de transferência.
+RESPONSABILIDADE: Experiência de preenchimento ágil e acessível (Unidades 2.3, 5 e 8.3).
+*/
+.grade-contato {
+display: grid;
+grid-template-columns: 1fr;
+gap: var(--eqX-espaco-lg);
+margin-top: var(--eqX-espaco-lg);
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+}
+
+.coluna-formulario {
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+}
+
+.grupo-campo {
+margin-bottom: var(--eqX-espaco-md);
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+}
+
+.grupo-campo label {
+display: block;
+font-weight: 600;
+margin-bottom: var(--eqX-espaco-xs);
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+.obrigatorio {
+color: var(--eqX-cor-erro);
+}
+
+.grupo-campo input,
+.grupo-campo select,
+.grupo-campo textarea {
+width: 100%;
+max-width: 100%;
+box-sizing: border-box;
+padding: var(--eqX-espaco-sm);
+border: 1px solid var(--eqX-cor-borda);
+border-radius: var(--eqX-raio-borda);
+font-family: inherit;
+font-size: 1rem;
+}
+
+.grupo-campo input[aria-invalid="true"],
+.grupo-campo textarea[aria-invalid="true"] {
+border-color: var(--eqX-cor-erro);
+background-color: #fff5f5;
+}
+
+.mensagem-erro {
+display: block;
+color: var(--eqX-cor-erro);
+font-size: 0.85rem;
+font-weight: 600;
+margin-top: var(--eqX-espaco-xs);
+min-height: 1.25rem;
+
+}
+
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+.resultado-formulario {
+margin-top: var(--eqX-espaco-lg);
+padding: var(--eqX-espaco-md);
+background-color: #ecfdf5;
+border: 1px solid #6ee7b7;
+border-radius: var(--eqX-raio-borda);
+color: #065f46;
+width: 100%;
+max-width: 100%;
+box-sizing: border-box;
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+.resultado-formulario h2 {
+font-size: 1.1rem;
+margin-bottom: var(--eqX-espaco-xs);
+color: #065f46;
+}
+
+.resultado-formulario p {
+margin-bottom: var(--eqX-espaco-xs);
+line-height: 1.45;
+white-space: pre-wrap;
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+.coluna-canais {
+background-color: var(--eqX-cor-fundo-alt);
+padding: var(--eqX-espaco-md);
+border-radius: var(--eqX-raio-borda);
+border: 1px solid var(--eqX-cor-borda);
+display: flex;
+flex-direction: column;
+gap: var(--eqX-espaco-md);
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+.item-canal {
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+}
+
+.item-canal h2 {
+font-size: 0.9rem;
+color: var(--eqX-cor-primaria);
+letter-spacing: 0.05em;
+margin-bottom: 4px;
+}
+
+.item-canal p {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: var(--eqX-espaco-xs);
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+font-size: 0.95rem;
+}
+
+.item-canal span {
+overflow-wrap: anywhere;
+word-break: break-word;
+min-width: 0;
+color: var(--eqX-cor-texto);
+}
+
+.btn-copiar {
+background: transparent;
+border: none;
+color: var(--eqX-cor-primaria);
+font-weight: 700;
+cursor: pointer;
+text-decoration: underline;
+padding: 4px 6px;
+border-radius: var(--eqX-raio-borda);
+font-size: 0.85rem;
+flex-shrink: 0;
+}
+
+.feedback-copia {
+font-size: 0.85rem;
+font-weight: 600;
+color: var(--eqX-cor-sucesso);
+min-height: 1.5rem;
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+.aviso-atendimento {
+font-size: 0.85rem;
+color: var(--eqX-cor-texto-secundario);
+border-top: 1px solid var(--eqX-cor-borda);
+padding-top: var(--eqX-espaco-md);
+overflow-wrap: anywhere;
+word-break: break-word;
+}
+
+/*
+BLOCO: Seção 4 - Perguntas Frequentes (FAQ com details/summary)
+PARA QUE SERVE: Apresentar o sanfonado de perguntas com funcionalidade nativa do navegador.
+O QUE FAZ: Estiliza o resumo clicável (<summary>) com indicador de expansão (+) e (-) sem JS pesado.
+RESPONSABILIDADE: Operação 100% nativa por clique e teclado (Unidades 2 e 5).
+*/
+.lista-faq {
+display: flex;
+flex-direction: column;
+gap: var(--eqX-espaco-sm);
+margin-top: var(--eqX-espaco-lg);
+}
+
+.item-faq {
+border: 1px solid var(--eqX-cor-borda);
+border-radius: var(--eqX-raio-borda);
+overflow: hidden;
+background-color: var(--eqX-cor-fundo);
+}
+
+.pergunta-faq {
+padding: var(--eqX-espaco-md);
+font-weight: 700;
+cursor: pointer;
+list-style: none;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.pergunta-faq::-webkit-details-marker {
+display: none;
+}
+
+.pergunta-faq::after {
+content: "+";
+font-size: 1.35rem;
+font-weight: 700;
+color: var(--eqX-cor-primaria);
+}
+
+.item-faq[open] .pergunta-faq {
+border-bottom: 1px solid var(--eqX-cor-borda);
+background-color: var(--eqX-cor-fundo-alt);
+}
+
+.item-faq[open] .pergunta-faq::after {
+content: "−";
+}
+
+.resposta-faq {
+padding: var(--eqX-espaco-md);
+color: var(--eqX-cor-texto-secundario);
+}
+
+/*
+BLOCO: Rodapé Global (Footer)
+PARA QUE SERVE: Exibir os créditos e ano do site com visual sóbrio.
+O QUE FAZ: Centraliza o texto com borda superior e cores de texto secundárias.
+RESPONSABILIDADE: Fechamento visual do layout (Unidade 2).
+*/
+.rodape {
+background-color: var(--eqX-cor-fundo-alt);
+border-top: 1px solid var(--eqX-cor-borda);
+padding: var(--eqX-espaco-lg) 0;
+text-align: center;
+color: var(--eqX-cor-texto-secundario);
+font-size: 0.9rem;
+}
+
+/* ==========================================================================
+BLOCO: Media Queries de Estrutura e Responsividade Progressiva (Mobile-First)
+PARA QUE SERVE: Modificar o comportamento da tela e dos blocos estruturais conforme a largura disponível.
+O QUE FAZ: Define breakpoints para Tablets (>= 768px) e Desktops (>= 1024px) que expandem
+cabeçalho, navegação, catálogo, contato e painéis para múltiplas colunas de forma fluida.
+RESPONSABILIDADE: Layout 100% responsivo, adaptável e sem transbordamento lateral (Unidades 3.4, 3.5 e 3.7).
+=== FICHA DA EQUIPE: Ajuste os breakpoints conforme diretrizes do professor ===
+========================================================================== */
