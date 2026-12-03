@@ -163,11 +163,25 @@ function formatarMoeda(valor) {
   return formatadorBRL.format(numero);
 }
 
+<<<<<<< HEAD
 function obterAbaInicial() {
   try {
     const salva = sessionStorage.getItem(CHAVE_ABA_STORAGE);
     if (salva && ABAS_VALIDAS.includes(salva)) {
       return salva;
+=======
+function function obterAbaInicial() {
+  try {
+    const salva = sessionStorage.getItem(CHAVE_ABA_STORAGE);
+    if (salva && ABAS_VALIDAS.includes(salva)) {
+      return salva;
+    }
+  } catch (_) {
+    // Ignora caso sessionStorage esteja indisponível
+  }
+  return "empresa";
+}
+>>>>>>> d816490 (Atualiza arquivos e organiza mídia do projeto)
     }
   } catch (_) {
     // Ignora caso sessionStorage esteja indisponível
