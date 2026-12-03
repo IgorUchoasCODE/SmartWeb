@@ -1341,4 +1341,183 @@ RESPONSABILIDADE: Layout 100% responsivo, adaptável e sem transbordamento later
 === FICHA DA EQUIPE: Ajuste os breakpoints conforme diretrizes do professor ===
 ========================================================================== */
 =======
->>>>>>> 95d816350f611d1af12086f4e9d9d9b87a0484bc
+
+/* --------------------------------------------------------------------------
+ESTRUTURA: Tablet e Telas Médias (min-width: 768px)
+-------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+h1 {
+font-size: 2.25rem;
+}
+
+/* Estrutura do Cabeçalho: logo à esquerda e botão de pedido à direita */
+.topo-conteudo {
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+
+.btn-pedido-topo {
+width: auto;
+}
+
+/* Estrutura das Abas: navegação horizontal com divisores verticais */
+.abas-lista {
+flex-direction: row;
+}
+
+.aba {
+text-align: center;
+border-bottom: none;
+border-right: 1px solid var(--eqX-cor-borda);
+}
+
+.aba.ativa {
+border-left: none;
+border-bottom: 4px solid var(--eqX-cor-primaria);
+}
+
+/* Estrutura do Hero: botões de ação alinhados lado a lado */
+.hero-acoes {
+flex-direction: row;
+width: auto;
+}
+
+.hero-acoes .botao {
+width: auto;
+}
+
+/* Estrutura do Banner de Promoção: conteúdo à esquerda e botão à direita */
+.banner-promocao-conteudo {
+display: grid;
+grid-template-columns: 1fr auto;
+align-items: center;
+gap: var(--eqX-espaco-lg);
+}
+
+.banner-badge-wrapper {
+grid-column: 1 / -1;
+}
+
+.banner-detalhes {
+grid-column: 1 / 2;
+}
+
+.banner-cta {
+grid-column: 2 / 3;
+margin-top: 0;
+}
+
+/* Estrutura Institucional: rótulo na coluna esquerda (14rem) e conteúdo à direita */
+.bloco-institucional {
+grid-template-columns: 14rem 1fr;
+gap: var(--eqX-espaco-lg);
+padding: var(--eqX-espaco-lg);
+}
+
+/* Estrutura das Categorias: 3 colunas em grade */
+.grade-categorias {
+grid-template-columns: repeat(3, 1fr);
+}
+
+/* Estrutura do Como Trabalhamos: 2 colunas */
+.lista-trabalho {
+grid-template-columns: repeat(2, 1fr);
+}
+
+/* Estrutura dos Controles do Catálogo: filtros e ordenação na mesma linha */
+.linha-controles-secundarios {
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-end;
+gap: var(--eqX-espaco-lg);
+}
+
+.filtros-linha {
+width: auto;
+flex: 1;
+}
+
+.btn-filtro {
+flex: initial;
+}
+
+.campo-ordenacao {
+width: auto;
+min-width: 16rem;
+}
+
+/* Estrutura do Catálogo: 2 colunas */
+.grade-catalogo {
+grid-template-columns: repeat(2, 1fr);
+gap: var(--eqX-espaco-lg);
+}
+
+/* Estrutura da Barra de Resumo do Pedido: horizontal */
+.barra-resumo-pedido {
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: var(--eqX-espaco-md) var(--eqX-espaco-lg);
+text-align: left;
+}
+
+.resumo-pedido-info {
+justify-content: flex-start;
+font-size: 1.05rem;
+}
+
+.barra-resumo-pedido .btn-expandir-pedido {
+width: auto;
+}
+
+/* Estrutura do Contato: 3 partes formulário, 2 partes canais */
+.grade-contato {
+grid-template-columns: 3fr 2fr;
+gap: var(--eqX-espaco-xl);
+}
+
+.coluna-canais {
+padding: var(--eqX-espaco-lg);
+}
+
+/* Estrutura do Drawer: largura limitada a 28rem com alinhamento à direita */
+.painel-pedido-drawer {
+left: auto;
+right: 0;
+max-width: 28rem;
+}
+
+.corpo-pedido-drawer {
+padding: var(--eqX-espaco-lg);
+}
+
+.tabela-pedido {
+font-size: 0.95rem;
+}
+
+.tabela-pedido th,
+.tabela-pedido td {
+padding: var(--eqX-espaco-xs) var(--eqX-espaco-sm);
+}
+
+.acoes-pedido {
+flex-direction: row;
+width: auto;
+}
+
+.acoes-pedido .botao {
+width: auto;
+}
+}
+
+/* --------------------------------------------------------------------------
+ESTRUTURA: Desktop e Telas Grandes (min-width: 1024px)
+-------------------------------------------------------------------------- */
+@media (min-width: 1024px) {
+/* Catálogo em 3 colunas em telas largas para melhor aproveitamento visual */
+.grade-catalogo {
+grid-template-columns: repeat(3, 1fr);
+gap: var(--eqX-espaco-lg);
+    }
+}
